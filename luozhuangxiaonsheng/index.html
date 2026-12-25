@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>裸妆小女生_清透自然妆容教程_学生党淡妆技巧</title>
+<meta name="description" content="裸妆小女生品牌官网，分享清透自然妆容教程、学生党淡妆技巧、平价彩妆推荐与日常养肤心得，帮助小女生轻松画出干净通透的裸妆小女生妆感。">
+<meta name="keywords" content="裸妆小女生,清透自然妆容,学生党淡妆,日常裸妆教程,平价彩妆">
+<meta name="theme-color" content="#f6a6b2">
+<link rel="canonical" href="https://www.luozhuangxiaonv.com/">
+<meta property="og:title" content="裸妆小女生_清透自然妆容教程_学生党淡妆技巧">
+<meta property="og:description" content="清透自然妆容与日常裸妆教程，为小女生打造干净通透的素颜感妆面。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "裸妆小女生",
+  "url": "https://www.luozhuangxiaonv.com/",
+  "description": "裸妆小女生品牌官网，专注清透自然妆容与日常淡妆教学。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Brand",
+    "name": "裸妆小女生",
+    "slogan": "干净通透，是最好看的底妆"
+  }
+}
+</script>
+<style>
+:root{
+  --pink:#e9819a;
+  --pink-deep:#c65a78;
+  --pink-soft:#fde8ec;
+  --mint:#7fc8b6;
+  --mint-soft:#e6f7f3;
+  --ink:#2c2430;
+  --ink-2:#584c5f;
+  --line:#ecdfe4;
+  --bg:#fdfafb;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 8px 28px rgba(120,70,90,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:2px solid var(--pink-deep);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* 顶部条 */
+.topbar{
+  background:linear-gradient(90deg,var(--pink-soft),var(--mint-soft));
+  color:var(--ink-2);
+  font-size:.8rem;
+  text-align:center;
+  padding:.45rem .8rem;
+  letter-spacing:.02em;
+}
+.topbar b{color:var(--pink-deep)}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.04em;color:var(--pink-deep);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--mint));display:inline-block}
+.logo span{font-size:.7rem;font-weight:500;color:var(--ink-2);letter-spacing:0}
+nav.main ul{display:flex;gap:1.6rem;align-items:center}
+nav.main a{font-size:.92rem;color:var(--ink-2);padding:.3rem 0;position:relative;transition:color .25s}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;border-radius:2px;background:var(--pink);transition:width .28s}
+nav.main a:hover{color:var(--pink-deep)}
+nav.main a:hover::after{width:100%}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.15rem .15rem .15rem .8rem;transition:border-color .25s,box-shadow .25s}
+.search-box:focus-within{border-color:var(--pink);box-shadow:0 0 0 3px var(--pink-soft)}
+.search-box input{border:none;outline:none;background:none;width:8.5rem;font-size:.85rem;color:var(--ink);padding:.25rem 0}
+.search-box button{background:var(--pink);color:#fff;border-radius:999px;width:2rem;height:2rem;font-size:.85rem;display:grid;place-items:center;transition:background .25s,transform .2s}
+.search-box button:hover{background:var(--pink-deep)}
+.search-box button:active{transform:scale(.94)}
+.burger{display:none;width:2.4rem;height:2.4rem;border-radius:10px;background:#fff;border:1px solid var(--line);font-size:1.15rem;line-height:1;color:var(--pink-deep)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:3.4rem 0 3.8rem;background:
+  radial-gradient(circle at 88% 12%,var(--mint-soft),transparent 55%),
+  radial-gradient(circle at 6% 88%,var(--pink-soft),transparent 55%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.14em;color:var(--pink-deep);background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;margin-bottom:1rem}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.28;letter-spacing:.01em;margin-bottom:1rem}
+h1 em{font-style:normal;color:var(--pink-deep);position:relative}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.1em;height:.28em;background:var(--pink-soft);z-index:-1;border-radius:4px}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:34em;margin-bottom:1.6rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.5rem;border-radius:999px;font-size:.92rem;font-weight:600;transition:transform .2s,box-shadow .25s,background .25s}
+.btn-primary{background:linear-gradient(135deg,var(--pink),#f0a3b5);color:#fff;box-shadow:0 6px 18px rgba(233,129,154,.38)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(233,129,154,.45)}
+.btn-ghost{background:#fff;color:var(--pink-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--pink);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{border-left:2px solid var(--pink-soft);padding-left:.8rem}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--pink-deep);line-height:1.2}
+.hero-stats span{font-size:.78rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/4.3;object-fit:cover;width:100%}
+.hero-card{
+  position:absolute;bottom:-1.2rem;left:-1rem;background:#fff;border-radius:16px;padding:.8rem 1rem;
+  box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;font-size:.8rem;max-width:15rem;border:1px solid var(--line);
+}
+.hero-card img{width:3rem;height:3rem;border-radius:50%;object-fit:cover;flex:0 0 3rem}
+.hero-card strong{display:block;font-size:.85rem}
+.hero-card span{color:var(--ink-2)}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .hero-visual img{aspect-ratio:16/10}
+  .hero-card{left:auto;right:.6rem;bottom:-1.4rem}
+}
+
+/* 通用 section */
+section{padding:3.6rem 0}
+.sec-head{text-align:center;max-width:44em;margin:0 auto 2.2rem}
+.sec-head .tag{font-size:.75rem;letter-spacing:.16em;color:var(--mint);font-weight:700}
+h2{font-size:clamp(1.4rem,2.6vw,1.95rem);line-height:1.4;margin:.4rem 0 .7rem}
+.sec-head p{color:var(--ink-2);font-size:.94rem}
+
+/* 特点卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:transform .28s,box-shadow .28s,border-color .28s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f3d5dd}
+.card .ico{width:2.8rem;height:2.8rem;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;background:var(--pink-soft);color:var(--pink-deep);margin-bottom:.9rem}
+.card:nth-child(2) .ico{background:var(--mint-soft);color:#3f8f7d}
+.card h3{font-size:1.03rem;margin-bottom:.45rem}
+.card p{font-size:.88rem;color:var(--ink-2)}
+
+/* 步骤列表 */
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.step{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:box-shadow .28s,transform .28s}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.step .num{flex:0 0 2.5rem;height:2.5rem;border-radius:50%;background:linear-gradient(135deg,var(--pink),#f4b6c2);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1rem}
+.step h3{font-size:1rem;margin-bottom:.35rem}
+.step p{font-size:.87rem;color:var(--ink-2)}
+
+/* 筛选与图库 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:1.8rem}
+.chip{padding:.45rem 1.1rem;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:.85rem;color:var(--ink-2);transition:all .25s}
+.chip:hover{border-color:var(--pink);color:var(--pink-deep)}
+.chip[aria-pressed="true"]{background:var(--pink);color:#fff;border-color:var(--pink);box-shadow:0 5px 14px rgba(233,129,154,.32)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.look{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.look:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.look img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.look .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.look h3{font-size:1.02rem}
+.look p{font-size:.85rem;color:var(--ink-2);flex:1}
+.look .meta{display:flex;align-items:center;justify-content:space-between;font-size:.78rem;color:var(--ink-2);padding-top:.4rem;border-top:1px dashed var(--line)}
+.look .tagline{display:inline-block;font-size:.72rem;color:#3f8f7d;background:var(--mint-soft);border-radius:999px;padding:.12rem .7rem;align-self:flex-start}
+.like-btn{display:inline-flex;align-items:center;gap:.35rem;font-size:.8rem;padding:.28rem .7rem;border-radius:999px;background:var(--pink-soft);color:var(--pink-deep);font-weight:600;transition:transform .18s,background .25s}
+.like-btn:hover{background:#fbd7df}
+.like-btn:active{transform:scale(.93)}
+.like-btn[aria-pressed="true"]{background:var(--pink);color:#fff}
+.no-result{grid-column:1/-1;text-align:center;color:var(--ink-2);font-size:.92rem;padding:2rem 0}
+
+/* 专栏/文章 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;background:linear-gradient(135deg,var(--pink-soft),var(--mint-soft));border-radius:26px;padding:2.2rem;overflow:hidden}
+.feature img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.feature h2{margin-top:.4rem}
+.feature p{color:var(--ink-2);font-size:.93rem;margin-bottom:.9rem}
+.feature .mini-list li{font-size:.88rem;color:var(--ink-2);padding-left:1.2rem;position:relative;margin-bottom:.35rem}
+.feature .mini-list li::before{content:"✦";position:absolute;left:0;color:var(--pink-deep);font-size:.75rem}
+
+/* 数据条 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem 1rem}
+.metrics strong{display:block;font-size:1.7rem;color:var(--pink-deep);line-height:1.2}
+.metrics span{font-size:.8rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{max-width:52rem;margin-inline:auto;display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .25s,box-shadow .25s}
+.faq-item.open{border-color:#f3d5dd;box-shadow:var(--shadow)}
+.faq-q{width:100%;text-align:left;padding:1rem 1.2rem;font-size:.95rem;font-weight:600;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q .arr{transition:transform .3s;color:var(--pink-deep);font-size:.85rem;flex:0 0 auto}
+.faq-item.open .arr{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-a p{font-size:.88rem;color:var(--ink-2);padding-bottom:1.1rem}
+
+/* 评论 */
+.comments{max-width:52rem;margin-inline:auto}
+.comment-list{display:flex;flex-direction:column;gap:1rem;margin-bottom:1.2rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;display:flex;gap:.9rem}
+.comment img{width:2.6rem;height:2.6rem;border-radius:50%;object-fit:cover;flex:0 0 2.6rem}
+.comment .who{font-size:.86rem;font-weight:700}
+.comment .who span{font-weight:400;color:var(--ink-2);font-size:.75rem;margin-left:.4rem}
+.comment p{font-size:.86rem;color:var(--ink-2)}
+.comment-form{display:flex;flex-direction:column;gap:.7rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem}
+.comment-form textarea{width:100%;resize:vertical;min-height:4.5rem;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;font-family:inherit;font-size:.88rem;color:var(--ink);outline:none;transition:border-color .25s}
+.comment-form textarea:focus{border-color:var(--pink);box-shadow:0 0 0 3px var(--pink-soft)}
+.comment-form .row{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap}
+
+/* 页脚 */
+footer.site{background:linear-gradient(180deg,#fff,#fdf3f5);border-top:1px solid var(--line);padding:2.8rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+.foot-grid h4{font-size:.92rem;margin-bottom:.8rem}
+.foot-grid p,.foot-grid a{font-size:.84rem;color:var(--ink-2)}
+.foot-grid li{margin-bottom:.4rem}
+.foot-grid a:hover{color:var(--pink-deep)}
+.foot-bottom{margin-top:2rem;padding-top:1.2rem;border-top:1px dashed var(--line);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-2)}
+
+/* 回到顶部 */
+.totop{position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;box-shadow:0 8px 20px rgba(233,129,154,.4);opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .3s,transform .3s;z-index:60}
+.totop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.totop:hover{background:var(--pink-deep)}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:2.4rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;font-size:.85rem;padding:.65rem 1.2rem;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .metrics{grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  .burger{display:grid}
+  nav.main{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:0 1.2rem}
+  nav.main a{display:block;padding:.8rem 0;border-bottom:1px solid var(--line)}
+  nav.main ul li:last-child a{border-bottom:none}
+  .search-box input{width:5.5rem}
+  .grid-3,.steps{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr;padding:1.4rem}
+  section{padding:2.6rem 0}
+  .hero{padding:2.4rem 0 3rem}
+}
+@media(max-width:480px){
+  .grid-4,.foot-grid{grid-template-columns:1fr}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .logo{font-size:1rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="topbar">今日 2026 年 12 月 24 日 · 冬日干燥季，<b>裸妆小女生</b>提醒你先养肤再上妆 ☃</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="dot"></span>裸妆小女生<span>素颜感妆容品牌官网</span></a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#steps">上妆步骤</a></li>
+        <li><a href="#looks">妆容图鉴</a></li>
+        <li><a href="#guide">淡妆指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">妆友说</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" role="search" onsubmit="return false;">
+        <label class="sr" for="searchInput">搜索妆容</label>
+        <input id="searchInput" type="search" placeholder="搜索妆容/关键词" autocomplete="off">
+        <button type="submit" aria-label="搜索">⌕</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">清透自然妆容 · 学生党淡妆</span>
+        <h1>裸妆小女生，把<em>素颜感</em>画得干净又通透</h1>
+        <p class="lead">我们相信，小女生不需要厚重的粉底和夸张的眼妆。裸妆小女生专注于日常淡妆的轻薄底妆、自然眉眼与轻盈唇色，让每一次出门都像天生好气色，适合上学、通勤、约会与见家长。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#steps">查看上妆步骤</a>
+          <a class="btn btn-ghost" href="#looks">浏览妆容图鉴</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>妆面教程</span></div>
+          <div><strong>4.9</strong><span>用户评分</span></div>
+          <div><strong>36万</strong><span>妆友关注</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=70" alt="裸妆小女生的清透自然妆容特写，底妆轻薄透气，眉形柔和" loading="eager" width="900" height="990">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=120&q=60" alt="妆容顾问小满的头像" loading="lazy" width="120" height="120">
+          <div><strong>妆容顾问 · 小满</strong><span>底妆要薄，眉毛要淡</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">BRAND</span>
+        <h2>裸妆小女生的三条坚持</h2>
+        <p>轻薄、自然、好上手，是我们为小女生设计每一套裸妆方案时的起点。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">✿</div>
+          <h3>底妆要薄，不要厚</h3>
+          <p>小女生肌肤本身状态好，粉底液用量能省则省。我们建议用湿润美妆蛋少量多次拍开，只遮瑕黑眼圈与鼻翼泛红，保留一点真实肤感，妆面才不闷不假面。</p>
+        </article>
+        <article class="card">
+          <div class="ico">◐</div>
+          <h3>眉眼要淡，轮廓要柔</h3>
+          <p>眉形顺着原生眉流填补空隙，不要画成生硬的框；睫毛夹翘后刷一层纤长型睫毛打底即可。眉毛和眼线都选择灰棕色系，让裸妆小女生看起来温柔又清醒。</p>
+        </article>
+        <article class="card">
+          <div class="ico">❋</div>
+          <h3>唇颊要润，不要哑</h3>
+          <p>唇颊同色是自然感的关键。用带一点光泽的豆沙粉或蜜桃色，点在苹果肌和唇心并轻轻晕开，气色立刻提上来，比高光更耐看，也更适合日常淡妆。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 步骤 -->
+  <section id="steps" style="background:linear-gradient(180deg,#fff,#fdf7f9);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">HOW TO</span>
+        <h2>裸妆小女生日常上妆六步走</h2>
+        <p>全程控制在 10 分钟以内，适合早晨赶时间的学生党与上班族反复练习。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="num">1</div>
+          <div>
+            <h3>保湿打底，让粉更服帖</h3>
+            <p>洁面后用保湿水轻拍两遍，再上一层清爽乳液。等护肤品吸收约一分钟再上妆，可以明显减少卡粉与起皮，这是裸妆小女生最容易被忽略的一步。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="num">2</div>
+          <div>
+            <h3>轻薄底妆，只遮该遮的</h3>
+            <p>取绿豆大小粉底，点在脸中向外拍开。遮瑕只处理眼下和痘印，越少越好。颈部也要带一点，避免脸和脖子出现明显色差。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="num">3</div>
+          <div>
+            <h3>局部定妆，别全脸扑粉</h3>
+            <p>散粉只扫在额头、鼻翼和下巴，其余部位保留自然光泽。干皮小女生可以直接省掉散粉，改用定妆喷雾，妆感更通透。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="num">4</div>
+          <div>
+            <h3>淡眉淡眼，强调神采</h3>
+            <p>用细头眉笔顺着毛流画虚，眼影只用浅杏色打底，眼尾淡淡拉一条棕色内眼线，睫毛刷出根根分明，眼睛立刻有神却不显浓。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="num">5</div>
+          <div>
+            <h3>元气腮红，位置靠上</h3>
+            <p>腮红刷在笑肌偏上、靠近眼尾的位置，用余粉轻扫鼻尖。这样画出的裸妆小女生妆面自带少女感，还能顺带修饰脸部轮廓。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="num">6</div>
+          <div>
+            <h3>润唇收尾，气色落地</h3>
+            <p>先用唇膏打底，再薄涂一层水光唇釉，指腹抿开边缘。最后喷一层定妆喷雾，喷头与脸保持 20 厘米距离，妆面能保持一整天不起皮。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 妆容图鉴 -->
+  <section id="looks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">LOOKS</span>
+        <h2>妆容图鉴 · 挑选你的日常淡妆</h2>
+        <p>点击标签筛选，或在上方搜索框输入「约会」「上学」等关键词，快速找到适合的裸妆小女生妆面。</p>
+      </div>
+      <div class="filters" role="group" aria-label="妆容筛选">
+        <button class="chip" aria-pressed="true" data-filter="all">全部</button>
+        <button class="chip" aria-pressed="false" data-filter="校园">校园</button>
+        <button class="chip" aria-pressed="false" data-filter="约会">约会</button>
+        <button class="chip" aria-pressed="false" data-filter="通勤">通勤</button>
+        <button class="chip" aria-pressed="false" data-filter="季节">季节</button>
+      </div>
+      <div class="gallery" id="gallery">
+        <article class="look" data-filter="校园" data-keywords="上学 淡妆 学生党 素颜感">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=700&q=70" alt="校园上学裸妆小女生妆面，轻薄底妆与浅杏色眼影" loading="lazy" width="700" height="525">
+          <div class="body">
+            <span class="tagline">校园</span>
+            <h3>早八上学妆</h3>
+            <p>底妆几乎看不出，眉毛只补空隙，唇色选奶茶粉。八分钟完成，不闷痘也不显疲惫，是裸妆小女生最常画的日常妆面。</p>
+            <div class="meta">
+              <span>时长约 8 分钟</span>
+              <button class="like-btn" aria-pressed="false" data-likes="218">♡ <b>218</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="look" data-filter="约会" data-keywords="约会 水光 唇釉 少女感">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=70" alt="约会裸妆小女生妆面，带水光唇色与柔和腮红" loading="lazy" width="700" height="525">
+          <div class="body">
+            <span class="tagline">约会</span>
+            <h3>午后约会水光妆</h3>
+            <p>在腮红位置点一点高光膏，唇心叠加一层透明唇蜜，妆面在自然光下显得水润。记住越轻薄越好看，别贪心叠层。</p>
+            <div class="meta">
+              <span>时长约 12 分钟</span>
+              <button class="like-btn" aria-pressed="false" data-likes="356">♡ <b>356</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="look" data-filter="通勤" data-keywords="通勤 上班 干净 淡妆">
+          <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=700&q=70" alt="通勤裸妆小女生妆面，干净利落的眉眼与裸色唇" loading="lazy" width="700" height="525">
+          <div class="body">
+            <span class="tagline">通勤</span>
+            <h3>清爽通勤裸妆</h3>
+            <p>眉形略清晰一点，眼尾加一点棕色眼线提神，唇色换成偏砖的红棕薄涂。整体仍然清透，适合需要面对同事和客户的场合。</p>
+            <div class="meta">
+              <span>时长约 10 分钟</span>
+              <button class="like-btn" aria-pressed="false" data-likes="184">♡ <b>184</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="look" data-filter="季节" data-keywords="冬天 干燥 保湿 养肤">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="冬季保湿裸妆小女生妆面，润泽底妆与雾粉唇色" loading="lazy" width="700" height="525">
+          <div class="body">
+            <span class="tagline">季节</span>
+            <h3>冬季保湿裸妆</h3>
+            <p>冬天空气干燥，粉底换成带润泽质地的款式，上妆前加一层精华油。唇部先用唇膜厚敷五分钟，唇纹会明显变浅。</p>
+            <div class="meta">
+              <span>时长约 13 分钟</span>
+              <button class="like-btn" aria-pressed="false" data-likes="241">♡ <b>241</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="look" data-filter="校园" data-keywords="体育课 清爽 控油 学生党">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=700&q=70" alt="体育课后清爽裸妆小女生妆面，控油底妆与自然眉眼" loading="lazy" width="700" height="525">
+          <div class="body">
+            <span class="tagline">校园</span>
+            <h3>体育课清爽版</h3>
+            <p>用的是控油型妆前乳和轻薄粉饼补妆，眼妆只留下睫毛膏。担心出汗脱妆的小女生，可以把眼线和腮红换成防水款。</p>
+            <div class="meta">
+              <span>时长约 7 分钟</span>
+              <button class="like-btn" aria-pressed="false" data-likes="167">♡ <b>167</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="look" data-filter="约会" data-keywords="夜景 约会 提亮 腮红">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70" alt="夜晚约会裸妆小女生妆面，温和提亮的腮红与唇色" loading="lazy" width="700" height="525">
+          <div class="body">
+            <span class="tagline">约会</span>
+            <h3>夜景柔光妆</h3>
+            <p>灯光偏暗的环境里，可以比平时多一层腮红，位置稍微靠上。唇色选蜜桃偏橘，显得气色好，也不会在照片里显得过白。</p>
+            <div class="meta">
+              <span>时长约 15 分钟</span>
+              <button class="like-btn" aria-pressed="false" data-likes="302">♡ <b>302</b></button>
+            </div>
+          </div>
+        </article>
+        <p class="no-result" id="noResult" hidden>没有找到匹配的妆面，试试「约会」「校园」或「保湿」等关键词吧。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="metrics">
+        <div><strong>10 分钟</strong><span>平均上妆时长</span></div>
+        <div><strong>92%</strong><span>用户反馈更自然</span></div>
+        <div><strong>6 步</strong><span>标准裸妆流程</span></div>
+        <div><strong>0 厚重</strong><span>拒绝假面妆感</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 淡妆指南 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=900&q=70" alt="裸妆小女生使用的轻薄粉底与自然色系彩妆产品平铺" loading="lazy" width="900" height="720">
+        <div>
+          <span class="tag" style="font-size:.75rem;letter-spacing:.16em;color:var(--mint);font-weight:700;">GUIDE</span>
+          <h2>小女生淡妆指南：少而精的彩妆清单</h2>
+          <p>很多小女生以为化妆要买齐一桌东西，其实一套完整的裸妆小女生日常妆只需要五件：一支润色防晒、一块遮瑕、一支棕调眉笔、一盒低饱和腮红和一管润唇膏。学会取舍，妆面反而更干净。</p>
+          <p>挑选产品时先看质地和色号适配度，再看价格。轻薄的粉底更容易与皮肤融合；眉笔试色要看在自然光下是否与发色接近；腮红避免过重的紫调，否则容易让底妆显脏。</p>
+          <ul class="mini-list">
+            <li>妆前多一步保湿，能减少八成卡粉问题。</li>
+            <li>散粉只用在容易出油的区域，保留面中光泽。</li>
+            <li>妆容与衣着同色系，整体会更协调。</li>
+            <li>晚上一定要认真卸妆，再补一次保湿。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:linear-gradient(180deg,#fff,#fdf7f9);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于裸妆小女生的常见问题</h2>
+        <p>整理自妆友最常提问的十个问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">裸妆小女生的底妆为什么总感觉闷？<span class="arr">▾</span></button>
+          <div class="faq-a"><p>多半是粉底用量过多，或者妆前护肤品没有吸收就叠加。建议把粉底减到绿豆大小，用湿润的美妆蛋按压，并且只在需要修饰的地方增加第二层，其余部位保持轻薄。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">学生党预算有限，可以先买什么？<span class="arr">▾</span></button>
+          <div class="faq-a"><p>优先顺序是：润色防晒、遮瑕、眉笔。这三件决定了整体干净度。腮红和唇妆可以用同一支带颜色的润唇膏替代，既省钱也符合裸妆小女生的自然妆感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">眉毛天生浓密，还需要画吗？<span class="arr">▾</span></button>
+          <div class="faq-a"><p>需要，但方式不同。浓眉不要整条填色，只需修剪眉尾杂毛，用透明眉胶梳顺毛流，再用浅一度的染眉膏压淡一点颜色，妆面会更柔和。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">冬天化妆起皮，怎么急救？<span class="arr">▾</span></button>
+          <div class="faq-a"><p>起皮处先不要继续补粉。用温和的保湿喷雾湿敷两分钟，轻轻擦掉浮起的皮屑，再上一层薄乳液，等吸收后重新按压少量粉底，裸妆小女生在冬季尤其要注意这一步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一天下来底妆变暗，是色号选错了吗？<span class="arr">▾</span></button>
+          <div class="faq-a"><p>常见原因有两个：粉底氧化，或者补妆时不断叠加散粉。可以选择偏中性色调的粉底，随身带一块干净的粉扑先吸油再补妆，用量控制在薄薄一层。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">淡妆需要用卸妆油吗？<span class="arr">▾</span></button>
+          <div class="faq-a"><p>看是否用了防水彩妆和防晒。用到防水睫毛膏或高倍防晒时，建议先用温和卸妆产品，再洁面；只是轻薄底妆和润唇膏的话，温和洁面通常就能清洁干净。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 妆友说 -->
+  <section id="talk">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">COMMUNITY</span>
+        <h2>妆友说 · 她们这样画裸妆</h2>
+        <p>来自校园与职场的真实练习记录，欢迎在下方留下你的裸妆小女生心得。</p>
+      </div>
+      <div class="comments">
+        <div class="comment-list" id="commentList">
+          <article class="comment">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=60" alt="妆友阿狸的头像" loading="lazy" width="120" height="120">
+            <div>
+              <div class="who">阿狸<span>大一 · 校园妆</span></div>
+              <p>按六步法试了一周，最明显的变化是粉底用量少了一半。以前总觉得妆不够，其实是画太重了，现在同学都说我气色变好但看不出化妆。</p>
+            </div>
+          </article>
+          <article class="comment">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=60" alt="妆友小满的头像" loading="lazy" width="120" height="120">
+            <div>
+              <div class="who">小满<span>职场 · 通勤妆</span></div>
+              <p>冬天最大的收获是学会了先保湿再上妆。以前起皮就疯狂补粉，越补越干，现在改成喷雾加薄乳液，妆面终于服帖了，通勤一整天也没问题。</p>
+            </div>
+          </article>
+          <article class="comment">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=120&q=60" alt="妆友团子的头像" loading="lazy" width="120" height="120">
+            <div>
+              <div class="who">团子<span>新手 · 约会妆</span></div>
+              <p>一直不敢画腮红，怕显脸大。看完教程把位置挪到笑肌偏上，用余粉轻扫鼻尖，整个人的感觉立刻轻盈了，约会那天被夸了好几次。</p>
+            </div>
+          </article>
+        </div>
+        <form class="comment-form" id="commentForm">
+          <label class="sr" for="commentText">写下你的裸妆小女生的心得</label>
+          <textarea id="commentText" placeholder="分享你的裸妆小女生练习心得，比如底妆手法、色号选择…" required></textarea>
+          <div class="row">
+            <span style="font-size:.78rem;color:var(--ink-2);">友善交流，内容需与妆容教程相关</span>
+            <div style="display:flex;gap:.6rem;">
+              <button type="button" class="btn btn-ghost" id="copyLink" style="padding:.5rem 1.1rem;font-size:.82rem;">复制页面链接</button>
+              <button type="submit" class="btn btn-primary" style="padding:.5rem 1.3rem;font-size:.82rem;">发布心得</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>裸妆小女生</h4>
+        <p>专注清透自然妆容的日常淡妆品牌，为小女生提供上妆步骤、色号建议与养肤知识，让每一次素颜感妆面都经得起近距离。</p>
+      </div>
+      <div>
+        <h4>热门内容</h4>
+        <ul>
+          <li><a href="#steps">日常上妆六步法</a></li>
+          <li><a href="#looks">校园妆图鉴</a></li>
+          <li><a href="#guide">淡妆清单</a></li>
+          <li><a href="#faq">底妆问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#looks">妆容筛选</a></li>
+          <li><a href="#talk">妆友社区</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作与咨询</h4>
+        <p>内容合作：hello@luozhuangxiaonv.com<br>课程咨询：工作日 10:00–18:00<br>公众号：裸妆小女生</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 裸妆小女生 · 保留所有权利</span>
+      <span>本站内容整理自日常淡妆实践，仅作妆容参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  // 筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var looks = Array.prototype.slice.call(document.querySelectorAll('.look'));
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+  var searchInput = document.getElementById('searchInput');
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    looks.forEach(function(el){
+      var okFilter = activeFilter === 'all' || el.dataset.filter === activeFilter;
+      var hay = (el.dataset.keywords + ' ' + el.textContent).toLowerCase();
+      var okSearch = !q || hay.indexOf(q) !== -1;
+      var ok = okFilter && okSearch;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    noResult.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('b');
+      var n = parseInt(btn.dataset.likes, 10);
+      if(pressed){
+        n = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.textContent = '♡ ';
+      } else {
+        n = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.textContent = '♥ ';
+      }
+      btn.dataset.likes = n;
+      numEl.textContent = n;
+      if(!pressed) showToast('已收藏这套妆面，可在妆友社区继续讨论');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.contains('open');
+      if(open){
+        item.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // 评论提交（前端反馈）
+  var form = document.getElementById('commentForm');
+  var textarea = document.getElementById('commentText');
+  var list = document.getElementById('commentList');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = textarea.value.trim();
+    if(!val){ showToast('请先写下你的心得'); return; }
+    var article = document.createElement('article');
+    article.className = 'comment';
+    var avatar = document.createElement('img');
+    avatar.src = 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=60';
+    avatar.alt = '新妆友的头像';
+    avatar.width = 120; avatar.height = 120; avatar.loading = 'lazy';
+    var body = document.createElement('div');
+    var who = document.createElement('div');
+    who.className = 'who';
+    who.innerHTML = '匿名妆友<span>刚刚 · 新发布</span>';
+    var p = document.createElement('p');
+    p.textContent = val;
+    body.appendChild(who); body.appendChild(p);
+    article.appendChild(avatar); article.appendChild(body);
+    list.insertBefore(article, list.firstChild);
+    textarea.value = '';
+    showToast('心得已发布，感谢分享裸妆小女生经验');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
